@@ -21,5 +21,8 @@ Run the program by entering:
 Follow the prompts on screen.
   
 **Data sources (repos, posts, etc) used in our experiment:**    
+* [jQuery](https://github.com/jquery/jquery)   
+* [Angular.js](https://github.com/angular/angular.js)
+* [Bootstrap](https://github.com/twbs/bootstrap)
 
 **a list of the metrics you are collecting, justifying their use in answering your question**   
