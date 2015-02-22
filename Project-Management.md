@@ -1,2 +1,3 @@
-* milestones and timelines   
-* roles of team members   
+* milestones and timelines:  
+
+* roles of team members:  
