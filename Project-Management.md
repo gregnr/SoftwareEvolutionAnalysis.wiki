@@ -1,3 +1,7 @@
-* milestones and timelines:  
+### Milestones and timelines:  
 
-* roles of team members:  
+### Roles of team members:  
+Greg Richardson  
+Jordan Heemskerk   
+Parker Atkins    
+Rabjot Aujla
