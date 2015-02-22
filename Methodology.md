@@ -18,7 +18,7 @@ This will download dependencies used by the program into a **node_modules** dire
 Run the program by entering:   
 > node src/main.js   
 
-
+Follow the prompts on screen.
   
 **Data sources (repos, posts, etc) used in our experiment:**    
 
