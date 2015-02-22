@@ -1,4 +1,4 @@
-**Tools: **  
+**Tools:**  
 * Git   
 * Github (issue tracking API)  
 * JavaScript running under Node.js    
