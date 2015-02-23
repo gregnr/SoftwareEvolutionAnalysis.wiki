@@ -3,10 +3,7 @@ We created a [spreadsheet and graphs](https://github.com/gregnr/SoftwareEvolutio
 **Threats to validity:**   
 How well is the lines of code a measure to analysis our data.
  
-**Future work:**   
-Gather more data
->run more repositories using our tool
-
-Bug Fixes
-
-Add automatic Visualization/graphs
+**Future work:** 
+- Gather more data by running our tool on more repositories
+- Bug Fixes
+- Add automatic Visualization/graphs
