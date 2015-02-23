@@ -3,13 +3,13 @@ Identify code bases that have a significant history of unit tests provide issue 
 >January 30,2015
 
 Develop a script to determine two data sets: Frequency of bugs and volume of unit tests over time.   
->Febuary _____
+>Febuary 6,2015
 
 Graph the data and observe to see if there's any relation.   
->Febuary _____
+>Febuary 19,2015
 
 Write the results and its analysis   
->Febuary _____
+>Febuary 20,2015
 
 Finalize Report   
 >Febuary 23,2015
