@@ -5,7 +5,7 @@ This repository is for Project 1 assigned in SEng 371 - Software Evolution at th
     
 ### This Wiki contains:  
 
-1.The [[Question]] about software evolution.   
+1. The [[Question]] about software evolution.   
 2. [[Methodology]] used to answer the question.   
 3. [[Results]] of the Experiment.  
 4. [[Analysis]] of these results.  
