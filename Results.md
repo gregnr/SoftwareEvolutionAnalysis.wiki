@@ -1,5 +1,8 @@
 **Raw Results:**  
 
+This is a sample of the kinds of data that our tool can generate. For more examples, see [this spreadsheet](https://github.com/gregnr/SoftwareEvolutionAnalysis/blob/master/Results.xlsx).
+
+
 Week|	Issues	|Test Volume|	Change in Test Volume
 --- | --- | --- | ---
 133|	1|	0|	0
