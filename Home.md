@@ -3,7 +3,7 @@
 This repository is for Project 1 assigned in SEng 371 - Software Evolution at the University of Victoria.
    
     
-### This Repository contains:  
+### This Wiki contains:  
 
 1.The [[Question]] about software evolution.   
 2. [[Methodology]] used to answer the question.   
