@@ -15,7 +15,6 @@ Complete the write-up
 >Febuary 23,2015
 
 ### Roles of team members:  
-Greg Richardson  
-Jordan Heemskerk   
-Parker Atkins    
-Rabjot Aujla
+Greg Richardson  and Jordan Heemskerk: Chief developers   
+Parker Atkins: Development/Analysis    
+Rabjot Aujla: Project Management,Analyst
