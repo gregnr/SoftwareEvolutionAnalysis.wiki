@@ -11,7 +11,7 @@ Graph the data and observe to see if there's any relation.
 Write the results and its analysis   
 >Febuary _____
 
-Complete the write-up   
+Finalize Report   
 >Febuary 23,2015
 
 ### Roles of team members:  
