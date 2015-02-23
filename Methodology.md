@@ -27,7 +27,7 @@ Run the program by entering:
 
 Follow the prompts on screen.
   
-**Data sources (repos, posts, etc) used in our experiment:**    
-* [jQuery](https://github.com/jquery/jquery)   
+**Data sources used in our experiment:**    
+* [Pixi.js](https://github.com/GoodBoyDigital/pixi.js)   
 * [Angular.js](https://github.com/angular/angular.js)
-* [Bootstrap](https://github.com/twbs/bootstrap)
+* [MelonJS](https://github.com/melonjs/melonJS)
