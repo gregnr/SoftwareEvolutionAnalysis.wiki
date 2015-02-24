@@ -1,6 +1,6 @@
 **Raw Results:**  
 
-This is a sample of the kinds of data that our tool can generate. For more examples, see [this spreadsheet](https://github.com/gregnr/SoftwareEvolutionAnalysis/blob/master/Results.xlsx). Currently, the "Change in Test Volume" is calculated using Matlab, from the "Test Volume" metric. Generating this automatically is a future feature we would like to include in our tool.
+Below is a sample of the kinds of data that our tool can generate. For results on our chosen data sources, see [this spreadsheet](https://github.com/gregnr/SoftwareEvolutionAnalysis/blob/master/Results.xlsx). Currently, the "Change in Test Volume" is calculated using Matlab, from the "Test Volume" metric. Generating this automatically is a future feature we would like to include in our tool.
 
 
 Week|	Issues	|Test Volume|	Change in Test Volume
