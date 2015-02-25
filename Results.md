@@ -27,5 +27,6 @@ Week|	Issues	|Test Volume|	Change in Test Volume
 152|	3|	4284|	0
 153|	6|	4284|	0
 
-Sample Graph:
-![](https://github.com/gregnr/SoftwareEvolutionAnalysis/blob/master/wiki/images/Sample%20Graph.PNG)
+**Sample Graph:**  
+MelonJS:  
+![](https://github.com/gregnr/SoftwareEvolutionAnalysis/blob/master/wiki/images/MelonJS.PNG)  
