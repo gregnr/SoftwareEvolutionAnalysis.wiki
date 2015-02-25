@@ -30,3 +30,9 @@ Week|	Issues	|Test Volume|	Change in Test Volume
 **Sample Graph:**  
 MelonJS:  
 ![](https://github.com/gregnr/SoftwareEvolutionAnalysis/blob/master/wiki/images/MelonJS.PNG)  
+     
+Pixi:   
+![Pixi](https://github.com/gregnr/SoftwareEvolutionAnalysis/blob/master/wiki/images/Pixi.PNG)
+    
+Angular.js:    
+![Angular](https://github.com/gregnr/SoftwareEvolutionAnalysis/blob/master/wiki/images/Angular.PNG)
