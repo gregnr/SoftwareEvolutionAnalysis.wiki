@@ -22,4 +22,4 @@ Deploy project to server for public access  (future)
 Analyse graphs, prepare presentation/report
 
 
-For current status of the following items, you can check the Issues page of the project, which includes up to date information on who is assigned and state of work.
+*For current status of the following items, you can check the Issues page of the project, which includes up to date information on who is assigned and state of work.*
