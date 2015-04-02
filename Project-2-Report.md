@@ -1,17 +1,61 @@
-### This is a placeholder for our Project 2 report (extension of project 1).
+# Question
+### Is it possible that a relation exists between the amount of work that goes into creating test cases and the number of bugs that a project experiences? How does this change over time?
 
-* The question you are setting out to answer   
-* The methodology you are using to answer the question   
-  any tools you are using   
-* A copy of your source code, and instructions on how people can compile / run your code  
-* a list of the data sources (repos, posts, etc) you are using for your experiment  
-* a list of the metrics you are collecting, justifying their use in answering your question  
-* the results of your experiment  
-* an analysis of these results  
-* an answer to your original question based on these data sources and your methodology  
-* threats to validity  
-* future work  
-* project management information  
-  *  milestones and timelines
-  *  roles of team members
-* a link to a video screencast demonstrating your work!
+#####Hypothesis#####
+The amount of bugs a project has will decrease as the volume of unit tests increase.
+
+#####Importance of this in Software Evolution#####
+It could be of great interest to developers as understanding a relationship between test cases and issues would help to allocate the proper amount of resources to QA.
+
+#Methodology
+**Tools:**  
+* Git   
+* Github (issue tracking API)  
+* Node.js    
+* Plotly
+
+**Steps:** 
+
+1. Identify code bases that have a significant history of unit tests and provide issue tracking. We will be using Github for this.   
+2. Develop a script that will, given a github repository and a path to the unit test folder, determine two data sets: Frequency of bugs and volume of unit tests over time. We will gather the frequency of bugs by recording the number of issues opened per unit time. We will gather the volume of unit tests by measuring the number of lines of code in all files within the test directory per unit time. The unit of time will be weekly.   
+3. Graph the data and observe to see if there's any relation.
+
+**Instructions to run/compile our [code](https://github.com/gregnr/SoftwareEvolutionAnalysis/tree/master/src):**  
+
+Install Node.js and its package manager NPM. See [these instructions](https://github.com/joyent/node/wiki/Installing-Node.js-via-package-manager).   
+
+Clone the repository:   
+> git clone https://github.com/gregnr/SoftwareEvolutionAnalysis  
+
+Navigate into the repository's directory. Run the command:   
+> npm install   
+
+This will download dependencies used by the program into a **node_modules** directory.   
+
+Run the program by entering:   
+> node src/main.js   
+
+Follow the prompts on screen.
+  
+**Data sources used in our experiment:**    
+ 
+
+**List of metrics used in our experiment:**
+
+# Results:  
+  
+# Analysis:  
+> answer to to your original question based on these data sources and your methodology
+
+**Threats to validity:**  
+
+**Future work:** 
+
+#Project Management Information
+### Milestones and timelines: 
+  
+### Roles of team members:  
+
+
+
+
