@@ -58,27 +58,28 @@ Navigate to http://24.108.151.71:3000/
 #Project Management Information
 ### Milestones and timelines: 
   
-(March 11 - March 18, 2015)
-- [Integrate bootstrap and stand up the static UI](https://github.com/gregnr/SoftwareEvolutionAnalysis/issues/31)
-- [Formalize API and document](https://github.com/gregnr/SoftwareEvolutionAnalysis/issues/30)
-- [Filter Issues by labels, keywords and whether they are pull request](https://github.com/gregnr/SoftwareEvolutionAnalysis/issues/29)
-- [Allow Filtering Test File Types by Regex Expression](https://github.com/gregnr/SoftwareEvolutionAnalysis/issues/20)
 
-(March 18 - March 25, 2015)
-- [Hookup server side API to our tool](https://github.com/gregnr/SoftwareEvolutionAnalysis/issues/33)
-- [Get client side JS requests working to hookup API to static UI](https://github.com/gregnr/SoftwareEvolutionAnalysis/issues/32)
 
-(March 25 - April 1, 2015)
-- [UI artifacts for integrating with the Labels API](https://github.com/gregnr/SoftwareEvolutionAnalysis/issues/35)
-- [Add API for displaying list of project labels](https://github.com/gregnr/SoftwareEvolutionAnalysis/issues/34)
+* Integrate bootstrap and stand up the static UI  
+* Formalize API and document  
+>(March 11 - March 18, 2015)	
 
-(April 1 - April 8, 2015)
-- [Integration tasks, testing and verification (polishing of software)](https://github.com/gregnr/SoftwareEvolutionAnalysis/issues/36)
 
+* Filter Issues by labels, keywords and whether they are pull request  
+* Hookup server side API to our tool  
+>(March 18 - March 25, 2015)
+
+* Get client side JS requests working to hookup API to static UI  
+* UI artifacts for integrating with the Labels API  
+* Add API for displaying list of project labels  
+>(March 25 - April 1, 2015)
+
+* Integration tasks, testing and verification (polishing of software)  
+>(April 1 - April 8, 2015)
+
+* Deploy project to server for public access (future)  
+* Analyse graphs, prepare presentation/report  
 (By April 21, 2015)
-- [Deploy project to server for public access  (future)](https://github.com/gregnr/SoftwareEvolutionAnalysis/issues/38)
-- [Analyse graphs, prepare presentation/report](https://github.com/gregnr/SoftwareEvolutionAnalysis/issues/37)
-
 
 *For current status of the following items, you can check the [Issues page](https://github.com/gregnr/SoftwareEvolutionAnalysis/milestones) of the project, which includes up to date information on who is assigned and state of work.*
 
