@@ -25,7 +25,7 @@ It could be of great interest to developers as understanding a relationship betw
 3. Graph the data and observe to see if there's any relation.
 
 **Instructions to run/compile our [code](https://github.com/gregnr/SoftwareEvolutionAnalysis/tree/master/src):**  
-On command line:
+* On command line:
 
 Install Node.js and its package manager NPM. See [these instructions](https://github.com/joyent/node/wiki/Installing-Node.js-via-package-manager).   
 
@@ -42,7 +42,8 @@ Run the program by entering:
 
 Follow the prompts on screen.
 
-On internet browser:   
+* On Internet browser:   
+
 Navigate to http://24.108.151.71:3000/   
  
 **Data sources used in our experiment:**    
