@@ -42,9 +42,9 @@ Run the program by entering:
 
 Follow the prompts on screen.
 
-* On Internet browser:   
+**On Internet browser:**  
 
-Navigate to http://24.108.151.71:3000/   
+* Navigate to http://24.108.151.71:3000/   
 Input asked information and then Analyze.
  
 **Data sources used in our experiment:**    
