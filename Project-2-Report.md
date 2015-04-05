@@ -5,7 +5,7 @@ The goal of this project is to come up with an interesting question related to t
 ____   
 
 # Question
-### Is it possible that a relation exists between the amount of work that goes into creating test cases and the number of bugs that a project experiences? How does this change over time?
+**Is it possible that a relation exists between the amount of work that goes into creating test cases and the number of bugs that a project experiences? How does this change over time?**
 
 #####Hypothesis#####
 The amount of bugs a project has will decrease as the volume of unit tests increase.
