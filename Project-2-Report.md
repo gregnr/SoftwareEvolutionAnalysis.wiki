@@ -58,19 +58,19 @@ Navigate to http://24.108.151.71:3000/
 #Project Management Information
 ### Milestones and timelines: 
   
-
+  
 1.Integrate bootstrap and stand up the static UI  
 2.Formalize API and document  
 >(March 11 - March 18, 2015)	
-
-
-1. Filter Issues by labels, keywords and whether they are pull request  
-2. Hookup server side API to our tool  
+  
+  
+1.Filter Issues by labels, keywords and whether they are pull request  
+2.Hookup server side API to our tool  
 >(March 18 - March 25, 2015)
-
-1. Get client side JS requests working to hookup API to static UI  
-2. UI artifacts for integrating with the Labels API  
-3. Add API for displaying list of project labels  
+  
+1 Get client side JS requests working to hookup API to static UI  
+2.UI artifacts for integrating with the Labels API  
+3.Add API for displaying list of project labels  
 >(March 25 - April 1, 2015)
 
 1.Integration tasks, testing and verification (polishing of software)  
