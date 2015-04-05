@@ -2,6 +2,8 @@
   
 The goal of this project is to come up with an interesting question related to the evolution of software projects, then analysing real code bases to answer it. We are building a tool, Unit Test ROI Analyzer, with which we can see the relation between number of bugs and volume of unit tests over time.Our tool provides a graphical representation for finer analysing of the results.  For more accurate results user can include pull requests, filter issues by given label and by keyword search
 
+____   
+
 # Question
 ### Is it possible that a relation exists between the amount of work that goes into creating test cases and the number of bugs that a project experiences? How does this change over time?
 
@@ -10,6 +12,8 @@ The amount of bugs a project has will decrease as the volume of unit tests incre
 
 #####Importance of this in Software Evolution#####
 It could be of great interest to developers as understanding a relationship between test cases and issues would help to allocate the proper amount of resources to QA.
+
+____   
 
 #Methodology
 **Tools:**  
@@ -51,15 +55,20 @@ Input asked information and then Analyze.
  
 
 **List of metrics used in our experiment:**
+____  
 
 # Results:  
-  
+
+____  
+
 # Analysis:  
 > answer to to your original question based on these data sources and your methodology
 
 **Threats to validity:**  
 
 **Future work:** 
+
+____  
 
 #Project Management Information
 ### Milestones and timelines: 
@@ -85,6 +94,8 @@ Input asked information and then Analyze.
 1.Deploy project to server for public access (future)  
 2.Analyse graphs, prepare presentation/report  
 >(By April 21, 2015)
+
+____   
 
 ### Roles of team members:  
 
