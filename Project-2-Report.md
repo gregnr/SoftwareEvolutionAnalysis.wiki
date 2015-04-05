@@ -82,9 +82,9 @@ Navigate to http://24.108.151.71:3000/
 
 ### Roles of team members:  
 
-Greg Richardson and Jordan Heemskerk: Chief developers.
-Parker Atkins: Development/Analysis.
-Rabjot Aujla: Project Management.
+_Greg Richardson_ and _Jordan Heemskerk_: Chief developers.   
+_Parker Atkins_: Development/Analysis.   
+_Rabjot Aujla_: Project Management.   
 
 
 
