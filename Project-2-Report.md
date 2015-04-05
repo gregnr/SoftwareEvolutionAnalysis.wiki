@@ -59,27 +59,26 @@ Navigate to http://24.108.151.71:3000/
 ### Milestones and timelines: 
   
 
-
 * Integrate bootstrap and stand up the static UI  
-* Formalize API and document  
+Formalize API and document  
 >(March 11 - March 18, 2015)	
 
 
 * Filter Issues by labels, keywords and whether they are pull request  
-* Hookup server side API to our tool  
+Hookup server side API to our tool  
 >(March 18 - March 25, 2015)
 
 * Get client side JS requests working to hookup API to static UI  
-* UI artifacts for integrating with the Labels API  
-* Add API for displaying list of project labels  
+UI artifacts for integrating with the Labels API  
+Add API for displaying list of project labels  
 >(March 25 - April 1, 2015)
 
 * Integration tasks, testing and verification (polishing of software)  
 >(April 1 - April 8, 2015)
 
 * Deploy project to server for public access (future)  
-* Analyse graphs, prepare presentation/report  
-(By April 21, 2015)
+Analyse graphs, prepare presentation/report  
+>(By April 21, 2015)
 
 *For current status of the following items, you can check the [Issues page](https://github.com/gregnr/SoftwareEvolutionAnalysis/milestones) of the project, which includes up to date information on who is assigned and state of work.*
 
