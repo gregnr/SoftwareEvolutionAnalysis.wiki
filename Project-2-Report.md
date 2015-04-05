@@ -70,8 +70,8 @@ ____
 
 ____  
 
-#Project Management Information
-### Milestones and timelines: 
+###Project Management Information
+**Milestones and timelines:**   
   
   
 1.Integrate bootstrap and stand up the static UI  
