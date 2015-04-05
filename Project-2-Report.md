@@ -80,10 +80,11 @@ Navigate to http://24.108.151.71:3000/
 2.Analyse graphs, prepare presentation/report  
 >(By April 21, 2015)
 
-*For current status of the following items, you can check the [Issues page](https://github.com/gregnr/SoftwareEvolutionAnalysis/milestones) of the project, which includes up to date information on who is assigned and state of work.*
-
 ### Roles of team members:  
 
+Greg Richardson and Jordan Heemskerk: Chief developers.
+Parker Atkins: Development/Analysis.
+Rabjot Aujla: Project Management.
 
 
 
