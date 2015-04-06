@@ -63,9 +63,9 @@ ____
 # Analysis:  
 > answer to to your original question based on these data sources and your methodology
 
-**Threats to validity:**  
+### Threats to validity:   
 
-**Future work:** 
+###Future work: 
 
 ____  
 
