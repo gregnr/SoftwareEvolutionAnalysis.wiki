@@ -88,10 +88,10 @@ ____
 >(March 25 - April 1, 2015)
 
 1.Integration tasks, testing and verification (polishing of software)  
+2.Analyse graphs, prepare presentation/report  
 >(April 1 - April 8, 2015)
 
 1.Deploy project to server for public access (future)  
-2.Analyse graphs, prepare presentation/report  
 >(By April 21, 2015)
 
 ### Roles of team members:  
