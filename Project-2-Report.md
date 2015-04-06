@@ -58,6 +58,16 @@ ____
 
 # Results:  
 
+**Final Graphs:**  
+  
+Ansible:  
+![](https://github.com/gregnr/SoftwareEvolutionAnalysis/blob/master/wiki/images/Ansible.PNG) 
+  
+Bootstrap:  
+![](https://github.com/gregnr/SoftwareEvolutionAnalysis/blob/master/wiki/images/Bootstrap.PNG)   
+  
+jQuery:  
+![](https://github.com/gregnr/SoftwareEvolutionAnalysis/blob/master/wiki/images/jQuery.PNG) 
 ____  
 
 # Analysis:  
