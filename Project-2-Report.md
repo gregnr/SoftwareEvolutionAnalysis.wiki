@@ -71,6 +71,8 @@ n = max number of weeks
 x = a week
 f(x) = test volume for week x
 ```
+
+These metrics have been chosen because we feel that the number of currently open issues is closely related to the number of bugs that exist in a piece of software. We also feel the amount of work being done on the test cases is loosely related to how many lines of code are being added or removed (we didn't bother to investigate the difference - an addition or removal is just considered a "change"). The Change in Test Volume metric helps shed insight into whether the test cases are currently being worked on, and how much they are being worked on.
 ____  
 
 # Results:  
