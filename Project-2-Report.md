@@ -54,14 +54,15 @@ Navigate to http://24.108.151.71:3000/
 The main data sources that will be presented are 3 repositories from GitHub that we ran our tool on, Ansible, Bootstrap and jQuery. With this in mind, the tool was actually ran on many more repositories, usually with similar results. Our tool was specifically designed with re-useablility in mind - it should work for any repository on GitHub, but the results will not generally mean anything unless the repository has both a testing directory and tracks their issues on GitHub. 
 
 **List of metrics used in our experiment:**
-The two main metrics used in this experiment are lines of code in test cases and the number of open issues. These are calculated on a weekly basis. Finally, we established a derived metric called Change in Test Volume as follows,
 
+The two main metrics used in this experiment are lines of code in test cases and the number of open issues. These are calculated on a weekly basis. Finally, we established a derived metric called Change in Test Volume as follows,
+```
 Change in Test Volume(x) = abs(f(x+1) - f(x)) for (x = 0 to n-1), where
 
 n = max number of weeks
 x = a week
 f(x) = test volume for week x
-
+```
 ____  
 
 # Results:  
