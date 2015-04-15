@@ -25,9 +25,12 @@ ____
 
 **Steps:** 
 
-1. Identify code bases that have a significant history of unit tests and provide issue tracking. We will be using Github for this.   
-2. Develop a script that will, given a github repository and a path to the unit test folder, determine two data sets: Frequency of bugs and volume of unit tests over time. We will gather the frequency of bugs by recording the number of issues opened per unit time. We will gather the volume of unit tests by measuring the number of lines of code in all files within the test directory per unit time. The unit of time will be weekly.   
-3. Graph the data and observe to see if there's any relation.
+1. Identify code bases that have a significant history of unit tests and provide issue tracking. We will be using Github "Explore" for this.   
+2. Develop a script that will, given a GitHub repository, the name of its main branch, and a path to the unit test folder, determine two data sets: Frequency of bugs and volume of unit tests over time. We will gather the frequency of bugs by recording the number of issues opened per unit time. We will gather the volume of unit tests by measuring the number of lines of code in all files within the test directory per unit time. The unit of time will be weekly. The script will also be provided a username and password for the user's GitHub account, to avoid the rate limiting in the GitHub API. A user will also be able to filter out pull requests from issues, as well as filter the issues by their tag and keywords in the title/body. This will allow for more fine-grained analysis of the repository.  
+3. Graph the data using plotly and make it available to the user through a web browser interface.
+4. Observe to see if there's any relation.
+
+In terms of development, the team followed an Agile structure, and detailed sprint information is available through our own issues and milestones of the GitHub project. We used a Pull Request workflow so that no code was committed to the master branch without having some sort of code review first. This helps to weed out silly mistakes, bugs and keeps everyone up to date on the current state of the project. 
 
 ### Instructions to run/compile our [code](https://github.com/gregnr/SoftwareEvolutionAnalysis/tree/master/src):  
 These instructions are for various Linux distributions (Ubuntu and CentOS tested)
