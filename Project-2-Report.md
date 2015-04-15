@@ -1,7 +1,8 @@
 #Introduction:
   
-The goal of this project is to come up with an interesting question related to the evolution of software projects, then analysing real code bases to answer it. We are building a tool, Unit Test ROI Analyzer, with which we can see the relation between number of bugs and volume of unit tests over time.Our tool provides a graphical representation for finer analysing of the results.  For more accurate results user can include pull requests, filter issues by given label and by keyword search. Here is the **[video](https://youtu.be/fdLlknpt4Ig)** demonstration of our tool.
+The goal of this project is to come up with an interesting question related to the evolution of software projects, then analysing real code bases to answer it. We are building a tool, Unit Test ROI Analyzer, with which we can see the relation between number of bugs and volume of unit tests over time.Our tool provides a graphical representation for finer analysing of the results.  For more accurate results user can include pull requests, filter issues by given label and by keyword search.
 
+**Video Demonstration** available **[on YouTube](https://youtu.be/fdLlknpt4Ig)** 
 ____   
 
 # Question
@@ -29,6 +30,8 @@ ____
 3. Graph the data and observe to see if there's any relation.
 
 ### Instructions to run/compile our [code](https://github.com/gregnr/SoftwareEvolutionAnalysis/tree/master/src):  
+These instructions are for various Linux distributions (Ubuntu and CentOS tested)
+
 **On command line:**  
 
 Install Node.js and its package manager NPM. See [these instructions](https://github.com/joyent/node/wiki/Installing-Node.js-via-package-manager).   
@@ -49,6 +52,11 @@ Follow the prompts on screen.
 **On Internet browser:**  
 
 Navigate to http://24.108.151.71:3000/   
+
+Note: this is a private server and will not always be available, especially because it isn't even a static IP. You can always run the server version by executing:
+> node src/server.js
+
+and then navigating to http://localhost:3000/ 
  
 **Data sources used in our experiment:**    
 The main data sources that will be presented are 3 repositories from GitHub that we ran our tool on, Ansible, Bootstrap and jQuery. With this in mind, the tool was actually ran on many more repositories, usually with similar results. Our tool was specifically designed with re-useablility in mind - it should work for any repository on GitHub, but the results will not generally mean anything unless the repository has both a testing directory and tracks their issues on GitHub. 
@@ -145,4 +153,3 @@ ____
 _Greg Richardson_ and _Jordan Heemskerk_: Chief developers.   
 _Parker Atkins_: Development/Analysis.   
 _Rabjot Aujla_: Project Management.   
-
