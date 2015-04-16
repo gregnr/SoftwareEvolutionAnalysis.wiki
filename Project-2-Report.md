@@ -120,12 +120,16 @@ jQuery:
 ____  
 
 # Analysis:  
-> answer to to your original question based on these data sources and your methodology
 
-### Threats to validity:   
+In Project 1, the tool did not include the necessary adjustments to allow for filtering out pull requests. This caused pull requests to be counted as issues. In Project 1, the results lead to us making some solid conclusions about the relation between bugs and testing. 
 
-###Future work: 
+However, in Project 2, once the pull requests and extraneous (non-bug) issues had been filtered out of our results, the conclusions that can be drawn become much weaker. As more repositories were analysed, the relations that we predicted in Project 1 also became less and less relevant. The curves for different projects were not smooth and often had striking differences, something that does not lend well to drawing any large general conclusions. Although we felt that the metrics we defined would help us to answer the question, maybe they are truly two independent quantities. 
 
+Regardless of this weakening, we still can make a prediction: in general, testing does not harm a project. That means that creating test cases rarely increases the bugs in the project. How much testing reduces bugs in a project still remains unclear. For this, we would recommend that future projects work on further filtering out bugs from other issues. The results could also be stronger if the algorithm worked on a smaller time scale. Something more fine grained than a week, such as a day or hours, might smooth out the graph a bit and make drawing conclusions easier. 
+
+There are a wealth of projects on GitHub that both have testing and track issues in the same place - this type of analysis works great on these types of projects. We leave the challenge of finding ways to track the same metrics for projects that don't follow this mantra for future investigators. 
+
+All in all, the answer to our original question is somewhat inconclusive. Although testing does not harm a project, we have proved nothing about what the exact effects of testing are on a project's issues. We successfully measured our metrics as defined, but the conclusions that can be drawn about their relation, once graphed against each other, remains a mystery. 
 ____  
 
 # Project Management Information
