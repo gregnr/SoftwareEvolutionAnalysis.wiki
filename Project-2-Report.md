@@ -54,7 +54,7 @@ Follow the prompts on screen.
 
 **On Internet browser:**  
 
-Navigate to http://24.108.151.71:3000/   
+Navigate to http://24.108.142.216:3000/   
 
 Note: this is a private server and will not always be available, especially because it isn't even a static IP. You can always run the server version by executing:
 > node src/server.js
